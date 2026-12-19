@@ -21,20 +21,6 @@
     "category": "syllabus"
   },
   {
-    "university": "Bhabha University",
-    "title": "Scheme & Syllabus",
-    "url": "https://www.bhabhauniversity.edu.in/syllabus/",
-    "date": "2026-10-28",
-    "category": "syllabus"
-  },
-  {
-    "university": "Bhabha University",
-    "title": "Bhabha IT Cell",
-    "url": "https://www.bhabhauniversity.edu.in/syllabus/bhabhaitcell.php",
-    "date": "2026-11-13",
-    "category": "syllabus"
-  },
-  {
     "university": "Devi Ahilya Vishwavidyalaya",
     "title": "MA (History) II and IV Semester Session 2026-27 New",
     "url": "https://www.dauniv.ac.in/public/frontassets/syllabus/MA-History-II-IV-Semester.pdf",
@@ -309,22 +295,29 @@
   },
   {
     "university": "Dr. Harisingh Gour Vishwavidyalaya,SAGAR",
-    "title": "Syllabus NEP Session 2022-23",
-    "url": "https://dhsgsu.edu.in/index.php/en/academics/syllabus-student",
+    "title": "Screen Reader",
+    "url": "https://dhsgsu.edu.in/index.php/en/screen-reader",
     "date": "2026-12-19",
     "category": "syllabus"
   },
   {
     "university": "Dr. Harisingh Gour Vishwavidyalaya,SAGAR",
-    "title": "Syllabus",
-    "url": "https://dhsgsu.edu.in/index.php/en/admissions/entrance/syllabus",
+    "title": "Internal Quality Assurance Cell (IQAC)",
+    "url": "https://dhsgsu.edu.in/index.php/en/iqac",
     "date": "2026-12-19",
     "category": "syllabus"
   },
   {
     "university": "Dr. Harisingh Gour Vishwavidyalaya,SAGAR",
-    "title": "National Service Scheme (NSS)",
-    "url": "https://dhsgsu.edu.in/index.php/en/student/national-service-scheme-nss",
+    "title": "राजभाषा",
+    "url": "https://www.dhsgsu.edu.in/index.php/en/rajbhasha-prakoshth-hindi-cell",
+    "date": "2026-12-19",
+    "category": "syllabus"
+  },
+  {
+    "university": "Dr. Harisingh Gour Vishwavidyalaya,SAGAR",
+    "title": "Feedback",
+    "url": "https://dhsgsu.edu.in/index.php/en/feedback-home",
     "date": "2026-12-19",
     "category": "syllabus"
   },
@@ -337,8 +330,841 @@
   },
   {
     "university": "Dr. Harisingh Gour Vishwavidyalaya,SAGAR",
+    "title": "Achievements",
+    "url": "https://dhsgsu.edu.in/index.php/en/achievement1",
+    "date": "2026-12-19",
+    "category": "syllabus"
+  },
+  {
+    "university": "Dr. Harisingh Gour Vishwavidyalaya,SAGAR",
+    "title": "Alumni",
+    "url": "https://dhsgsu.edu.in/index.php/en/alumni",
+    "date": "2026-12-19",
+    "category": "syllabus"
+  },
+  {
+    "university": "Dr. Harisingh Gour Vishwavidyalaya,SAGAR",
+    "title": "Accreditation",
+    "url": "https://dhsgsu.edu.in/index.php/en/accreditation",
+    "date": "2026-12-19",
+    "category": "syllabus"
+  },
+  {
+    "university": "Dr. Harisingh Gour Vishwavidyalaya,SAGAR",
+    "title": "Contact",
+    "url": "https://dhsgsu.edu.in/index.php/en/contact-us-main",
+    "date": "2026-12-19",
+    "category": "syllabus"
+  },
+  {
+    "university": "Dr. Harisingh Gour Vishwavidyalaya,SAGAR",
+    "title": "Site Menu",
+    "url": "https://dhsgsu.edu.in/index.php/en/site-menu",
+    "date": "2026-12-19",
+    "category": "syllabus"
+  },
+  {
+    "university": "Dr. Harisingh Gour Vishwavidyalaya,SAGAR",
+    "title": "हिंदी-वेबसाइट",
+    "url": "https://dhsgsu.edu.in/index.php/hi/",
+    "date": "2026-12-19",
+    "category": "syllabus"
+  },
+  {
+    "university": "Dr. Harisingh Gour Vishwavidyalaya,SAGAR",
+    "title": "About US: Overview",
+    "url": "https://dhsgsu.edu.in/index.php/en/about-us/about-us-overview",
+    "date": "2026-12-19",
+    "category": "syllabus"
+  },
+  {
+    "university": "Dr. Harisingh Gour Vishwavidyalaya,SAGAR",
+    "title": "Our Founder",
+    "url": "https://dhsgsu.edu.in/index.php/en/about-us/our-founder",
+    "date": "2026-12-19",
+    "category": "syllabus"
+  },
+  {
+    "university": "Dr. Harisingh Gour Vishwavidyalaya,SAGAR",
+    "title": "Vision & Mission",
+    "url": "https://dhsgsu.edu.in/index.php/en/about-us/vision",
+    "date": "2026-12-19",
+    "category": "syllabus"
+  },
+  {
+    "university": "Dr. Harisingh Gour Vishwavidyalaya,SAGAR",
+    "title": "Act, Statutes and Ordinances",
+    "url": "https://dhsgsu.edu.in/index.php/en/about-us/act-and-statutes-or-moa",
+    "date": "2026-12-19",
+    "category": "syllabus"
+  },
+  {
+    "university": "Dr. Harisingh Gour Vishwavidyalaya,SAGAR",
+    "title": "Institutional Development Plan",
+    "url": "https://dhsgsu.edu.in/index.php/en/about-us/institutional-development-plan",
+    "date": "2026-12-19",
+    "category": "syllabus"
+  },
+  {
+    "university": "Dr. Harisingh Gour Vishwavidyalaya,SAGAR",
+    "title": "Affiliated College",
+    "url": "https://dhsgsu.edu.in/index.php/en/about-us/affiliated-college",
+    "date": "2026-12-19",
+    "category": "syllabus"
+  },
+  {
+    "university": "Dr. Harisingh Gour Vishwavidyalaya,SAGAR",
+    "title": "Community College",
+    "url": "https://dhsgsu.edu.in/index.php/en/about-us/community-college",
+    "date": "2026-12-19",
+    "category": "syllabus"
+  },
+  {
+    "university": "Dr. Harisingh Gour Vishwavidyalaya,SAGAR",
+    "title": "Accreditation",
+    "url": "https://dhsgsu.edu.in/index.php/en/about-us/accreditation",
+    "date": "2026-12-19",
+    "category": "syllabus"
+  },
+  {
+    "university": "Dr. Harisingh Gour Vishwavidyalaya,SAGAR",
+    "title": "Recognitions and Approvals",
+    "url": "https://dhsgsu.edu.in/index.php/en/about-us/recognitions-and-approvals",
+    "date": "2026-12-19",
+    "category": "syllabus"
+  },
+  {
+    "university": "Dr. Harisingh Gour Vishwavidyalaya,SAGAR",
+    "title": "Annual Report",
+    "url": "https://dhsgsu.edu.in/index.php/en/about-us/annual-report",
+    "date": "2026-12-19",
+    "category": "syllabus"
+  },
+  {
+    "university": "Dr. Harisingh Gour Vishwavidyalaya,SAGAR",
+    "title": "Sponsoring Body Details",
+    "url": "https://dhsgsu.edu.in/index.php/en/about-us/sponsoring-body-details",
+    "date": "2026-12-19",
+    "category": "syllabus"
+  },
+  {
+    "university": "Dr. Harisingh Gour Vishwavidyalaya,SAGAR",
+    "title": "Madhya Bharti: Journal of Science",
+    "url": "https://dhsgsu.edu.in/index.php/en/about-us/pub-2/madhya-bharti/madhya-bharti-journal-of-science",
+    "date": "2026-12-19",
+    "category": "syllabus"
+  },
+  {
+    "university": "Dr. Harisingh Gour Vishwavidyalaya,SAGAR",
+    "title": "Madhya Bharti Manviki Evam Samaj Vigyan Shodh Patrika",
+    "url": "https://dhsgsu.edu.in/index.php/en/introduction",
+    "date": "2026-12-19",
+    "category": "syllabus"
+  },
+  {
+    "university": "Dr. Harisingh Gour Vishwavidyalaya,SAGAR",
+    "title": "Sagarika",
+    "url": "https://dhsgsu.edu.in/index.php/en/about-us/pub-2/sagrika-sans",
+    "date": "2026-12-19",
+    "category": "syllabus"
+  },
+  {
+    "university": "Dr. Harisingh Gour Vishwavidyalaya,SAGAR",
+    "title": "Natyam",
+    "url": "https://dhsgsu.edu.in/index.php/en/about-us/pub-2/natyam-sans",
+    "date": "2026-12-19",
+    "category": "syllabus"
+  },
+  {
+    "university": "Dr. Harisingh Gour Vishwavidyalaya,SAGAR",
+    "title": "Media Clipping",
+    "url": "https://dhsgsu.edu.in/index.php/en/about-us/media-and-photo-gallery/press-cutting",
+    "date": "2026-12-19",
+    "category": "syllabus"
+  },
+  {
+    "university": "Dr. Harisingh Gour Vishwavidyalaya,SAGAR",
+    "title": "Photo Gallery",
+    "url": "https://dhsgsu.edu.in/index.php/en/about-us/media-and-photo-gallery/photo-gallerys",
+    "date": "2026-12-19",
+    "category": "syllabus"
+  },
+  {
+    "university": "Dr. Harisingh Gour Vishwavidyalaya,SAGAR",
+    "title": "Media Release",
+    "url": "https://dhsgsu.edu.in/index.php/en/about-us/media-and-photo-gallery/press-release",
+    "date": "2026-12-19",
+    "category": "syllabus"
+  },
+  {
+    "university": "Dr. Harisingh Gour Vishwavidyalaya,SAGAR",
+    "title": "Video Gallery",
+    "url": "https://dhsgsu.edu.in/index.php/en/about-us/media-and-photo-gallery/test-video-gallery",
+    "date": "2026-12-19",
+    "category": "syllabus"
+  },
+  {
+    "university": "Dr. Harisingh Gour Vishwavidyalaya,SAGAR",
+    "title": "Media Coordination",
+    "url": "https://dhsgsu.edu.in/index.php/en/about-us/media-and-photo-gallery/media-coordination",
+    "date": "2026-12-19",
+    "category": "syllabus"
+  },
+  {
+    "university": "Dr. Harisingh Gour Vishwavidyalaya,SAGAR",
+    "title": "Newsletter",
+    "url": "https://dhsgsu.edu.in/index.php/en/information-corner/newsletter",
+    "date": "2026-12-19",
+    "category": "syllabus"
+  },
+  {
+    "university": "Dr. Harisingh Gour Vishwavidyalaya,SAGAR",
+    "title": "Policies and Reports",
+    "url": "https://dhsgsu.edu.in/index.php/en/about-us/policies-and-reports",
+    "date": "2026-12-19",
+    "category": "syllabus"
+  },
+  {
+    "university": "Dr. Harisingh Gour Vishwavidyalaya,SAGAR",
+    "title": "Contact US",
+    "url": "https://www.dhsgsu.edu.in/index.php/en/contact-us-main",
+    "date": "2026-12-19",
+    "category": "syllabus"
+  },
+  {
+    "university": "Dr. Harisingh Gour Vishwavidyalaya,SAGAR",
+    "title": "Visitor",
+    "url": "https://dhsgsu.edu.in/index.php/en/administration/visitor",
+    "date": "2026-12-19",
+    "category": "syllabus"
+  },
+  {
+    "university": "Dr. Harisingh Gour Vishwavidyalaya,SAGAR",
+    "title": "Chancellor",
+    "url": "https://dhsgsu.edu.in/index.php/en/administration/chancellor",
+    "date": "2026-12-19",
+    "category": "syllabus"
+  },
+  {
+    "university": "Dr. Harisingh Gour Vishwavidyalaya,SAGAR",
+    "title": "Pro Chancellor",
+    "url": "https://dhsgsu.edu.in/index.php/en/administration/pro-chancellor",
+    "date": "2026-12-19",
+    "category": "syllabus"
+  },
+  {
+    "university": "Dr. Harisingh Gour Vishwavidyalaya,SAGAR",
+    "title": "Vice Chancellor",
+    "url": "https://dhsgsu.edu.in/index.php/en/administration/vice-chancellor",
+    "date": "2026-12-19",
+    "category": "syllabus"
+  },
+  {
+    "university": "Dr. Harisingh Gour Vishwavidyalaya,SAGAR",
+    "title": "Pro-Vice-Chancellor",
+    "url": "https://dhsgsu.edu.in/index.php/en/administration/pro-vice-chancellor",
+    "date": "2026-12-19",
+    "category": "syllabus"
+  },
+  {
+    "university": "Dr. Harisingh Gour Vishwavidyalaya,SAGAR",
+    "title": "Registrar",
+    "url": "https://dhsgsu.edu.in/index.php/en/administration/registrar",
+    "date": "2026-12-19",
+    "category": "syllabus"
+  },
+  {
+    "university": "Dr. Harisingh Gour Vishwavidyalaya,SAGAR",
+    "title": "University Court",
+    "url": "https://dhsgsu.edu.in/index.php/en/administration/statutory-bodies/the-court",
+    "date": "2026-12-19",
+    "category": "syllabus"
+  },
+  {
+    "university": "Dr. Harisingh Gour Vishwavidyalaya,SAGAR",
+    "title": "Academic Council",
+    "url": "https://dhsgsu.edu.in/index.php/en/administration/statutory-bodies/the-academic-council",
+    "date": "2026-12-19",
+    "category": "syllabus"
+  },
+  {
+    "university": "Dr. Harisingh Gour Vishwavidyalaya,SAGAR",
+    "title": "Board of Studies",
+    "url": "https://dhsgsu.edu.in/index.php/en/administration/statutory-bodies/board-of-studies",
+    "date": "2026-12-19",
+    "category": "syllabus"
+  },
+  {
+    "university": "Dr. Harisingh Gour Vishwavidyalaya,SAGAR",
+    "title": "Finance Committee",
+    "url": "https://dhsgsu.edu.in/index.php/en/administration/statutory-bodies/finance-committee",
+    "date": "2026-12-19",
+    "category": "syllabus"
+  },
+  {
+    "university": "Dr. Harisingh Gour Vishwavidyalaya,SAGAR",
+    "title": "Academic Programme Committee",
+    "url": "https://dhsgsu.edu.in/index.php/en/administration/statutory-bodies/academic-programme-committee",
+    "date": "2026-12-19",
+    "category": "syllabus"
+  },
+  {
+    "university": "Dr. Harisingh Gour Vishwavidyalaya,SAGAR",
+    "title": "Finance Officer",
+    "url": "https://dhsgsu.edu.in/index.php/en/administration/finance-officer/fin-officer",
+    "date": "2026-12-19",
+    "category": "syllabus"
+  },
+  {
+    "university": "Dr. Harisingh Gour Vishwavidyalaya,SAGAR",
+    "title": "Finance Section",
+    "url": "https://dhsgsu.edu.in/index.php/en/administration/finance-officer/fin-section",
+    "date": "2026-12-19",
+    "category": "syllabus"
+  },
+  {
+    "university": "Dr. Harisingh Gour Vishwavidyalaya,SAGAR",
+    "title": "Proctors",
+    "url": "https://dhsgsu.edu.in/index.php/en/administration/proctor",
+    "date": "2026-12-19",
+    "category": "syllabus"
+  },
+  {
+    "university": "Dr. Harisingh Gour Vishwavidyalaya,SAGAR",
+    "title": "Controller of Examination",
+    "url": "https://dhsgsu.edu.in/index.php/en/administration/controller-of-examination",
+    "date": "2026-12-19",
+    "category": "syllabus"
+  },
+  {
+    "university": "Dr. Harisingh Gour Vishwavidyalaya,SAGAR",
+    "title": "Rajbhasha Prakoshth (Hindi Cell)",
+    "url": "https://dhsgsu.edu.in/index.php/en/administration/cells/rajbhasha-prakoshth-hindi-cell",
+    "date": "2026-12-19",
+    "category": "syllabus"
+  },
+  {
+    "university": "Dr. Harisingh Gour Vishwavidyalaya,SAGAR",
+    "title": "RTI Cell",
+    "url": "https://dhsgsu.edu.in/index.php/en/administration/cells/rti-cell",
+    "date": "2026-12-19",
+    "category": "syllabus"
+  },
+  {
+    "university": "Dr. Harisingh Gour Vishwavidyalaya,SAGAR",
+    "title": "IT-CELL",
+    "url": "https://dhsgsu.edu.in/index.php/en/administration/cells/it-c",
+    "date": "2026-12-19",
+    "category": "syllabus"
+  },
+  {
+    "university": "Dr. Harisingh Gour Vishwavidyalaya,SAGAR",
+    "title": "International Cell",
+    "url": "https://dhsgsu.edu.in/index.php/en/administration/cells/it-c-2",
+    "date": "2026-12-19",
+    "category": "syllabus"
+  },
+  {
+    "university": "Dr. Harisingh Gour Vishwavidyalaya,SAGAR",
+    "title": "SC/ST/OBC Cell",
+    "url": "https://dhsgsu.edu.in/index.php/en/administration/cells/scst-cell",
+    "date": "2026-12-19",
+    "category": "syllabus"
+  },
+  {
+    "university": "Dr. Harisingh Gour Vishwavidyalaya,SAGAR",
+    "title": "DigiLocker NAD CELL",
+    "url": "https://dhsgsu.edu.in/index.php/en/administration/cells/digilocker-nad-cell",
+    "date": "2026-12-19",
+    "category": "syllabus"
+  },
+  {
+    "university": "Dr. Harisingh Gour Vishwavidyalaya,SAGAR",
+    "title": "Officers",
+    "url": "https://dhsgsu.edu.in/index.php/en/administration/officers",
+    "date": "2026-12-19",
+    "category": "syllabus"
+  },
+  {
+    "university": "Dr. Harisingh Gour Vishwavidyalaya,SAGAR",
+    "title": "Chief Vigilance Officer",
+    "url": "https://dhsgsu.edu.in/index.php/en/administration/chief-vigilance-officer",
+    "date": "2026-12-19",
+    "category": "syllabus"
+  },
+  {
+    "university": "Dr. Harisingh Gour Vishwavidyalaya,SAGAR",
+    "title": "Ombudsperson",
+    "url": "https://dhsgsu.edu.in/index.php/en/administration/ombudsperson",
+    "date": "2026-12-19",
+    "category": "syllabus"
+  },
+  {
+    "university": "Dr. Harisingh Gour Vishwavidyalaya,SAGAR",
+    "title": "Executive Council",
+    "url": "https://dhsgsu.edu.in/index.php/en/administration/the-executive-council",
+    "date": "2026-12-19",
+    "category": "syllabus"
+  },
+  {
+    "university": "Dr. Harisingh Gour Vishwavidyalaya,SAGAR",
+    "title": "Internal Complaint Committee",
+    "url": "https://dhsgsu.edu.in/index.php/en/administration/internal-complaint-committee",
+    "date": "2026-12-19",
+    "category": "syllabus"
+  },
+  {
+    "university": "Dr. Harisingh Gour Vishwavidyalaya,SAGAR",
+    "title": "Directors",
+    "url": "https://dhsgsu.edu.in/index.php/en/administration/directors",
+    "date": "2026-12-19",
+    "category": "syllabus"
+  },
+  {
+    "university": "Dr. Harisingh Gour Vishwavidyalaya,SAGAR",
+    "title": "Academic Affairs (DoAA)",
+    "url": "https://dhsgsu.edu.in/index.php/en/administration/directors/academic-affairs",
+    "date": "2026-12-19",
+    "category": "syllabus"
+  },
+  {
+    "university": "Dr. Harisingh Gour Vishwavidyalaya,SAGAR",
+    "title": "Faculty Affairs (DoFA)",
+    "url": "https://dhsgsu.edu.in/index.php/en/administration/directors/director-of-faculty-affairs-dofa",
+    "date": "2026-12-19",
+    "category": "syllabus"
+  },
+  {
+    "university": "Dr. Harisingh Gour Vishwavidyalaya,SAGAR",
+    "title": "Planning and Resource Generation - DPRG",
+    "url": "https://dhsgsu.edu.in/index.php/en/administration/directors/planning-and-resource-generation-dprg",
+    "date": "2026-12-19",
+    "category": "syllabus"
+  },
+  {
+    "university": "Dr. Harisingh Gour Vishwavidyalaya,SAGAR",
+    "title": "Directors - DORD",
+    "url": "https://www.dhsgsu.edu.in/index.php/en/research/research-development-dord",
+    "date": "2026-12-19",
+    "category": "syllabus"
+  },
+  {
+    "university": "Dr. Harisingh Gour Vishwavidyalaya,SAGAR",
+    "title": "Academic Leadership",
+    "url": "https://dhsgsu.edu.in/index.php/en/administration/academic-leadership",
+    "date": "2026-12-19",
+    "category": "syllabus"
+  },
+  {
+    "university": "Dr. Harisingh Gour Vishwavidyalaya,SAGAR",
+    "title": "Dean Students Welfare (DSW)",
+    "url": "https://dhsgsu.edu.in/index.php/en/administration/academic-leadership/dean-students-welfare-dsw",
+    "date": "2026-12-19",
+    "category": "syllabus"
+  },
+  {
+    "university": "Dr. Harisingh Gour Vishwavidyalaya,SAGAR",
+    "title": "Heads",
+    "url": "https://dhsgsu.edu.in/index.php/en/administration/academic-leadership/heads",
+    "date": "2026-12-19",
+    "category": "syllabus"
+  },
+  {
+    "university": "Dr. Harisingh Gour Vishwavidyalaya,SAGAR",
+    "title": "Deans of Schools",
+    "url": "https://dhsgsu.edu.in/index.php/en/administration/academic-leadership/deans-of-schools",
+    "date": "2026-12-19",
+    "category": "syllabus"
+  },
+  {
+    "university": "Dr. Harisingh Gour Vishwavidyalaya,SAGAR",
+    "title": "Organizational Structure",
+    "url": "https://dhsgsu.edu.in/index.php/en/administration/organizational-structure-m",
+    "date": "2026-12-19",
+    "category": "syllabus"
+  },
+  {
+    "university": "Dr. Harisingh Gour Vishwavidyalaya,SAGAR",
     "title": "Schools & Departments",
     "url": "https://dhsgsu.edu.in/index.php/en/academics/schools-departments",
+    "date": "2026-12-19",
+    "category": "syllabus"
+  },
+  {
+    "university": "Dr. Harisingh Gour Vishwavidyalaya,SAGAR",
+    "title": "Details of Academic Programs",
+    "url": "https://dhsgsu.edu.in/index.php/en/academics/details-of-academic-programs",
+    "date": "2026-12-19",
+    "category": "syllabus"
+  },
+  {
+    "university": "Dr. Harisingh Gour Vishwavidyalaya,SAGAR",
+    "title": "Distance Education",
+    "url": "https://dhsgsu.edu.in/index.php/en/academics/distance-education",
+    "date": "2026-12-19",
+    "category": "syllabus"
+  },
+  {
+    "university": "Dr. Harisingh Gour Vishwavidyalaya,SAGAR",
+    "title": "Syllabus NEP Session 2022-23",
+    "url": "https://dhsgsu.edu.in/index.php/en/academics/syllabus-student",
+    "date": "2026-12-19",
+    "category": "syllabus"
+  },
+  {
+    "university": "Dr. Harisingh Gour Vishwavidyalaya,SAGAR",
+    "title": "Scholarships",
+    "url": "https://dhsgsu.edu.in/index.php/en/academics/scholarships",
+    "date": "2026-12-19",
+    "category": "syllabus"
+  },
+  {
+    "university": "Dr. Harisingh Gour Vishwavidyalaya,SAGAR",
+    "title": "Academic Calendar",
+    "url": "https://dhsgsu.edu.in/index.php/en/academics/academic-calendar",
+    "date": "2026-12-19",
+    "category": "syllabus"
+  },
+  {
+    "university": "Dr. Harisingh Gour Vishwavidyalaya,SAGAR",
+    "title": "Swayam / Massive Open Online Courses",
+    "url": "https://dhsgsu.edu.in/index.php/en/academics/massive-open-online-courses-moocs",
+    "date": "2026-12-19",
+    "category": "syllabus"
+  },
+  {
+    "university": "Dr. Harisingh Gour Vishwavidyalaya,SAGAR",
+    "title": "Central Library",
+    "url": "https://dhsgsu.edu.in/index.php/en/academics/central-library",
+    "date": "2026-12-19",
+    "category": "syllabus"
+  },
+  {
+    "university": "Dr. Harisingh Gour Vishwavidyalaya,SAGAR",
+    "title": "Academic Collaborations",
+    "url": "https://dhsgsu.edu.in/index.php/en/academics/academic-collaborations",
+    "date": "2026-12-19",
+    "category": "syllabus"
+  },
+  {
+    "university": "Dr. Harisingh Gour Vishwavidyalaya,SAGAR",
+    "title": "Chairs",
+    "url": "https://dhsgsu.edu.in/index.php/en/academics/chairs",
+    "date": "2026-12-19",
+    "category": "syllabus"
+  },
+  {
+    "university": "Dr. Harisingh Gour Vishwavidyalaya,SAGAR",
+    "title": "List of Holidays",
+    "url": "https://dhsgsu.edu.in/index.php/en/academics/list-of-holidays",
+    "date": "2026-12-19",
+    "category": "syllabus"
+  },
+  {
+    "university": "Dr. Harisingh Gour Vishwavidyalaya,SAGAR",
+    "title": "Syllabus",
+    "url": "https://dhsgsu.edu.in/index.php/en/admissions/entrance/syllabus",
+    "date": "2026-12-19",
+    "category": "syllabus"
+  },
+  {
+    "university": "Dr. Harisingh Gour Vishwavidyalaya,SAGAR",
+    "title": "Fee Refund Policy",
+    "url": "https://dhsgsu.edu.in/index.php/en/admissions/fee-refund-policy",
+    "date": "2026-12-19",
+    "category": "syllabus"
+  },
+  {
+    "university": "Dr. Harisingh Gour Vishwavidyalaya,SAGAR",
+    "title": "Research & Development - DORD",
+    "url": "https://dhsgsu.edu.in/index.php/en/research/research-development-dord",
+    "date": "2026-12-19",
+    "category": "syllabus"
+  },
+  {
+    "university": "Dr. Harisingh Gour Vishwavidyalaya,SAGAR",
+    "title": "Placement Cell",
+    "url": "https://dhsgsu.edu.in/index.php/en/research/training-and-placement-cell/placement-cell",
+    "date": "2026-12-19",
+    "category": "syllabus"
+  },
+  {
+    "university": "Dr. Harisingh Gour Vishwavidyalaya,SAGAR",
+    "title": "Startup Cell",
+    "url": "https://dhsgsu.edu.in/index.php/en/research/training-and-placement-cell/startup-cell",
+    "date": "2026-12-19",
+    "category": "syllabus"
+  },
+  {
+    "university": "Dr. Harisingh Gour Vishwavidyalaya,SAGAR",
+    "title": "Dissertation/Field-Work",
+    "url": "https://dhsgsu.edu.in/index.php/en/research/dissertation-field-work",
+    "date": "2026-12-19",
+    "category": "syllabus"
+  },
+  {
+    "university": "Dr. Harisingh Gour Vishwavidyalaya,SAGAR",
+    "title": "Foreign/Industry Collaborations",
+    "url": "https://dhsgsu.edu.in/index.php/en/research/foreign-industry-collaborations",
+    "date": "2026-12-19",
+    "category": "syllabus"
+  },
+  {
+    "university": "Dr. Harisingh Gour Vishwavidyalaya,SAGAR",
+    "title": "Results",
+    "url": "https://dhsgsu.edu.in/index.php/en/student/university-examinations/results",
+    "date": "2026-12-19",
+    "category": "syllabus"
+  },
+  {
+    "university": "Dr. Harisingh Gour Vishwavidyalaya,SAGAR",
+    "title": "Old Question Papers",
+    "url": "https://dhsgsu.edu.in/index.php/en/student/university-examinations/old-question-papers",
+    "date": "2026-12-19",
+    "category": "syllabus"
+  },
+  {
+    "university": "Dr. Harisingh Gour Vishwavidyalaya,SAGAR",
+    "title": "Online Degree Application",
+    "url": "https://dhsgsu.edu.in/index.php/en/notices-college/3888-exam-section-dispno-7623-dt-20-03-2023",
+    "date": "2026-12-19",
+    "category": "syllabus"
+  },
+  {
+    "university": "Dr. Harisingh Gour Vishwavidyalaya,SAGAR",
+    "title": "Events",
+    "url": "https://www.dhsgsu.edu.in/index.php/en/events-all",
+    "date": "2026-12-19",
+    "category": "syllabus"
+  },
+  {
+    "university": "Dr. Harisingh Gour Vishwavidyalaya,SAGAR",
+    "title": "Academic Bank of Credit (ABC) Cell",
+    "url": "https://dhsgsu.edu.in/index.php/en/student/abc1",
+    "date": "2026-12-19",
+    "category": "syllabus"
+  },
+  {
+    "university": "Dr. Harisingh Gour Vishwavidyalaya,SAGAR",
+    "title": "DigiLocker NAD CELL",
+    "url": "https://www.dhsgsu.edu.in/index.php/en/administration/cells/digilocker-nad-cell",
+    "date": "2026-12-19",
+    "category": "syllabus"
+  },
+  {
+    "university": "Dr. Harisingh Gour Vishwavidyalaya,SAGAR",
+    "title": "Sports Facilities",
+    "url": "https://dhsgsu.edu.in/index.php/en/student/sports-facility",
+    "date": "2026-12-19",
+    "category": "syllabus"
+  },
+  {
+    "university": "Dr. Harisingh Gour Vishwavidyalaya,SAGAR",
+    "title": "National Cadet Corps (NCC)",
+    "url": "https://dhsgsu.edu.in/index.php/en/student/national-cadet-corps-ncc",
+    "date": "2026-12-19",
+    "category": "syllabus"
+  },
+  {
+    "university": "Dr. Harisingh Gour Vishwavidyalaya,SAGAR",
+    "title": "National Service Scheme (NSS)",
+    "url": "https://dhsgsu.edu.in/index.php/en/student/national-service-scheme-nss",
+    "date": "2026-12-19",
+    "category": "syllabus"
+  },
+  {
+    "university": "Dr. Harisingh Gour Vishwavidyalaya,SAGAR",
+    "title": "Boys Hostel",
+    "url": "https://dhsgsu.edu.in/index.php/en/student/hostel/boys-hostel",
+    "date": "2026-12-19",
+    "category": "syllabus"
+  },
+  {
+    "university": "Dr. Harisingh Gour Vishwavidyalaya,SAGAR",
+    "title": "Girls Hostel",
+    "url": "https://dhsgsu.edu.in/index.php/en/student/hostel/girls-hostel",
+    "date": "2026-12-19",
+    "category": "syllabus"
+  },
+  {
+    "university": "Dr. Harisingh Gour Vishwavidyalaya,SAGAR",
+    "title": "Girls Common Room",
+    "url": "https://dhsgsu.edu.in/index.php/en/student/hostel/girls-common-room",
+    "date": "2026-12-19",
+    "category": "syllabus"
+  },
+  {
+    "university": "Dr. Harisingh Gour Vishwavidyalaya,SAGAR",
+    "title": "Placement Cell",
+    "url": "https://dhsgsu.edu.in/index.php/en/student/placement-cell",
+    "date": "2026-12-19",
+    "category": "syllabus"
+  },
+  {
+    "university": "Dr. Harisingh Gour Vishwavidyalaya,SAGAR",
+    "title": "Student Grievance Cell",
+    "url": "https://dhsgsu.edu.in/index.php/en/student/student-grievance-cell",
+    "date": "2026-12-19",
+    "category": "syllabus"
+  },
+  {
+    "university": "Dr. Harisingh Gour Vishwavidyalaya,SAGAR",
+    "title": "Health Facilities",
+    "url": "https://dhsgsu.edu.in/index.php/en/student/health-facilities",
+    "date": "2026-12-19",
+    "category": "syllabus"
+  },
+  {
+    "university": "Dr. Harisingh Gour Vishwavidyalaya,SAGAR",
+    "title": "Internal Complaints Committee (Female Cell) - ICC",
+    "url": "https://dhsgsu.edu.in/index.php/en/student/internal-complaints-committee-female-cell-icc",
+    "date": "2026-12-19",
+    "category": "syllabus"
+  },
+  {
+    "university": "Dr. Harisingh Gour Vishwavidyalaya,SAGAR",
+    "title": "Anti-Ragging Cell",
+    "url": "https://dhsgsu.edu.in/index.php/en/student/anti-ragging-cell",
+    "date": "2026-12-19",
+    "category": "syllabus"
+  },
+  {
+    "university": "Dr. Harisingh Gour Vishwavidyalaya,SAGAR",
+    "title": "Equal Opportunity Cell",
+    "url": "https://dhsgsu.edu.in/index.php/en/student/equal-opportunity-cell",
+    "date": "2026-12-19",
+    "category": "syllabus"
+  },
+  {
+    "university": "Dr. Harisingh Gour Vishwavidyalaya,SAGAR",
+    "title": "Socio-Economically Disadvantaged Groups Cell (SEDG)",
+    "url": "https://dhsgsu.edu.in/index.php/en/student/socio-economically-disadvantaged-groups-cell-sedg",
+    "date": "2026-12-19",
+    "category": "syllabus"
+  },
+  {
+    "university": "Dr. Harisingh Gour Vishwavidyalaya,SAGAR",
+    "title": "Circulars & Notice",
+    "url": "https://www.dhsgsu.edu.in/index.php/en/announcement-notices",
+    "date": "2026-12-19",
+    "category": "syllabus"
+  },
+  {
+    "university": "Dr. Harisingh Gour Vishwavidyalaya,SAGAR",
+    "title": "Notices Student",
+    "url": "http://dhsgsu.edu.in/index.php/en/notices-student",
+    "date": "2026-12-19",
+    "category": "syllabus"
+  },
+  {
+    "university": "Dr. Harisingh Gour Vishwavidyalaya,SAGAR",
+    "title": "Notice College",
+    "url": "https://dhsgsu.edu.in/index.php/en/notices-college",
+    "date": "2026-12-19",
+    "category": "syllabus"
+  },
+  {
+    "university": "Dr. Harisingh Gour Vishwavidyalaya,SAGAR",
+    "title": "Notice General",
+    "url": "https://dhsgsu.edu.in/index.php/en/notices-general",
+    "date": "2026-12-19",
+    "category": "syllabus"
+  },
+  {
+    "university": "Dr. Harisingh Gour Vishwavidyalaya,SAGAR",
+    "title": "Student Council",
+    "url": "https://dhsgsu.edu.in/index.php/en/information-corner/student-council",
+    "date": "2026-12-19",
+    "category": "syllabus"
+  },
+  {
+    "university": "Dr. Harisingh Gour Vishwavidyalaya,SAGAR",
+    "title": "Student Corner",
+    "url": "https://dhsgsu.edu.in/index.php/en/students-corner",
+    "date": "2026-12-19",
+    "category": "syllabus"
+  },
+  {
+    "university": "Dr. Harisingh Gour Vishwavidyalaya,SAGAR",
+    "title": "Ph.D. Notifications",
+    "url": "https://dhsgsu.edu.in/index.php/en/information-corner/ph-d-notifications",
+    "date": "2026-12-19",
+    "category": "syllabus"
+  },
+  {
+    "university": "Dr. Harisingh Gour Vishwavidyalaya,SAGAR",
+    "title": "Officers",
+    "url": "https://dhsgsu.edu.in/index.php/en/information-corner/rti-details-of-central-public-information-officer-cpio-and-appellate-authority",
+    "date": "2026-12-19",
+    "category": "syllabus"
+  },
+  {
+    "university": "Dr. Harisingh Gour Vishwavidyalaya,SAGAR",
+    "title": "News, Recent events & Achievements",
+    "url": "https://dhsgsu.edu.in/index.php/en/events-all",
+    "date": "2026-12-19",
+    "category": "syllabus"
+  },
+  {
+    "university": "Dr. Harisingh Gour Vishwavidyalaya,SAGAR",
+    "title": "Reservation Roster",
+    "url": "https://dhsgsu.edu.in/index.php/en/information-corner/reservation-roster",
+    "date": "2026-12-19",
+    "category": "syllabus"
+  },
+  {
+    "university": "Dr. Harisingh Gour Vishwavidyalaya,SAGAR",
+    "title": "Study in India",
+    "url": "https://dhsgsu.edu.in/index.php/en/information-corner/study-in-india",
+    "date": "2026-12-19",
+    "category": "syllabus"
+  },
+  {
+    "university": "Dr. Harisingh Gour Vishwavidyalaya,SAGAR",
+    "title": "International Collaboration Cell",
+    "url": "https://dhsgsu.edu.in/index.php/en/centres/international-collaboration-cell",
+    "date": "2026-12-19",
+    "category": "syllabus"
+  },
+  {
+    "university": "Dr. Harisingh Gour Vishwavidyalaya,SAGAR",
+    "title": "TLCSS",
+    "url": "https://dhsgsu.edu.in/index.php/en/centres/tlcss",
+    "date": "2026-12-19",
+    "category": "syllabus"
+  },
+  {
+    "university": "Dr. Harisingh Gour Vishwavidyalaya,SAGAR",
+    "title": "Malaviya Mission Teacher Training Centers (MMTTC)",
+    "url": "https://dhsgsu.edu.in/index.php/en/centres/malaviya-mission-teacher-training-centers-mmttc",
+    "date": "2026-12-19",
+    "category": "syllabus"
+  },
+  {
+    "university": "Dr. Harisingh Gour Vishwavidyalaya,SAGAR",
+    "title": "Center for Advanced Research (CAR)",
+    "url": "https://dhsgsu.edu.in/index.php/en/centres/center-for-advanced-research",
+    "date": "2026-12-19",
+    "category": "syllabus"
+  },
+  {
+    "university": "Dr. Harisingh Gour Vishwavidyalaya,SAGAR",
+    "title": "Educational Multimedia Research Centre (EMRC)",
+    "url": "https://dhsgsu.edu.in/index.php/en/centres/electronic-multimedia-research-centre-emrc",
+    "date": "2026-12-19",
+    "category": "syllabus"
+  },
+  {
+    "university": "Dr. Harisingh Gour Vishwavidyalaya,SAGAR",
+    "title": "Population Research Centre",
+    "url": "https://dhsgsu.edu.in/index.php/en/centres/population-research-centre",
+    "date": "2026-12-19",
+    "category": "syllabus"
+  },
+  {
+    "university": "Dr. Harisingh Gour Vishwavidyalaya,SAGAR",
+    "title": "Center for Studies on Indigenous Knowledge",
+    "url": "https://dhsgsu.edu.in/index.php/en/centres/center-of-studies-on-indigenous-knowledge",
     "date": "2026-12-19",
     "category": "syllabus"
   },
@@ -462,20 +1288,6 @@
     "category": "syllabus"
   },
   {
-    "university": "Raja Mansingh Tomar Music & Arts University",
-    "title": "Academic Calendar 2025-26",
-    "url": "https://rmtmusicandartsuniversity.com/download/file/academics/skm.pdf",
-    "date": "2026-12-19",
-    "category": "syllabus"
-  },
-  {
-    "university": "Raja Mansingh Tomar Music & Arts University",
-    "title": "दीक्षांत 2025",
-    "url": "https://rmtmusicandartsuniversity.com/Dikshanat-2025",
-    "date": "2026-12-19",
-    "category": "syllabus"
-  },
-  {
     "university": "Raja Shankar Shah University, Chhindwara",
     "title": "राष्ट्रीय शिक्षा नीति 2020 अनुभाग प्रारूप 1 (b) अनुसार स्नातक प्रथम वर्ष के पाठ्यक्रम सत्र 2025–26 से लागू",
     "url": "https://highereducation.mp.gov.in/?page=E6xLRH%2F5NqUr1GVNP3%2BI4A%3D%3D&leftid=JUL9t1LHqftaDqryEIQFtg%3D%3D",
@@ -498,778 +1310,8 @@
   },
   {
     "university": "SAM Global University",
-    "title": "RadioSaaz",
-    "url": "https://radiosaaz.podpitara.com/",
-    "date": "2026-12-19",
-    "category": "syllabus"
-  },
-  {
-    "university": "SAM Global University",
-    "title": "Ask Saha",
-    "url": "https://samglobaluniversity.online/saha",
-    "date": "2026-12-19",
-    "category": "syllabus"
-  },
-  {
-    "university": "SAM Global University",
-    "title": "AI Campus Portal →",
-    "url": "https://samglobaluniversity.online/",
-    "date": "2026-12-19",
-    "category": "syllabus"
-  },
-  {
-    "university": "SAM Global University",
-    "title": "Staff Login",
-    "url": "https://accsoft.samglobaluniversity.ac.in/Accsoft/Login.aspx",
-    "date": "2026-12-19",
-    "category": "syllabus"
-  },
-  {
-    "university": "SAM Global University",
-    "title": "Student Login",
-    "url": "http://accsoft.samglobaluniversity.ac.in/accsoft/studentlogin.aspx",
-    "date": "2026-12-19",
-    "category": "syllabus"
-  },
-  {
-    "university": "SAM Global University",
-    "title": "Genius 2027",
-    "url": "https://www.samglobaluniversity.ac.in/genius/",
-    "date": "2026-12-19",
-    "category": "syllabus"
-  },
-  {
-    "university": "SAM Global University",
-    "title": "SAM HireFest 2027",
-    "url": "https://www.samglobaluniversity.ac.in/sam-hirefest-2027/",
-    "date": "2026-12-19",
-    "category": "syllabus"
-  },
-  {
-    "university": "SAM Global University",
-    "title": "Blog",
-    "url": "https://www.samglobaluniversity.ac.in/blog/",
-    "date": "2026-12-19",
-    "category": "syllabus"
-  },
-  {
-    "university": "SAM Global University",
-    "title": "July to December 2026",
-    "url": "https://www.samglobaluniversity.ac.in/july-to-december-2026/",
-    "date": "2026-12-19",
-    "category": "syllabus"
-  },
-  {
-    "university": "SAM Global University",
-    "title": "January to June 2026",
-    "url": "https://www.samglobaluniversity.ac.in/january-to-june-2026/",
-    "date": "2026-12-19",
-    "category": "syllabus"
-  },
-  {
-    "university": "SAM Global University",
-    "title": "July to December 2025",
-    "url": "https://www.samglobaluniversity.ac.in/july-to-december-2025/",
-    "date": "2026-12-19",
-    "category": "syllabus"
-  },
-  {
-    "university": "SAM Global University",
-    "title": "1st Sem/Year",
-    "url": "https://www.samglobaluniversity.ac.in/1st-semester-exam-time-table/",
-    "date": "2026-12-19",
-    "category": "syllabus"
-  },
-  {
-    "university": "SAM Global University",
-    "title": "2nd Sem/Year",
-    "url": "https://www.samglobaluniversity.ac.in/2nd-semester-exam-time-table/",
-    "date": "2026-12-19",
-    "category": "syllabus"
-  },
-  {
-    "university": "SAM Global University",
-    "title": "3rd Sem/Year",
-    "url": "https://www.samglobaluniversity.ac.in/3rd-semester-exam-time-table/",
-    "date": "2026-12-19",
-    "category": "syllabus"
-  },
-  {
-    "university": "SAM Global University",
-    "title": "4th Sem/Year",
-    "url": "https://www.samglobaluniversity.ac.in/4th-semester-exam-time-table/",
-    "date": "2026-12-19",
-    "category": "syllabus"
-  },
-  {
-    "university": "SAM Global University",
-    "title": "5th Sem/Year",
-    "url": "https://www.samglobaluniversity.ac.in/5th-semester-exam-time-table/",
-    "date": "2026-12-19",
-    "category": "syllabus"
-  },
-  {
-    "university": "SAM Global University",
-    "title": "6th Sem/Year",
-    "url": "https://www.samglobaluniversity.ac.in/6th-semester-exam-time-table/",
-    "date": "2026-12-19",
-    "category": "syllabus"
-  },
-  {
-    "university": "SAM Global University",
-    "title": "7th Sem/Year",
-    "url": "https://www.samglobaluniversity.ac.in/7th-semester-exam-time-table/",
-    "date": "2026-12-19",
-    "category": "syllabus"
-  },
-  {
-    "university": "SAM Global University",
-    "title": "8th Sem/Year",
-    "url": "https://www.samglobaluniversity.ac.in/8th-semester-exam-time-table/",
-    "date": "2026-12-19",
-    "category": "syllabus"
-  },
-  {
-    "university": "SAM Global University",
-    "title": "Phd Notification",
-    "url": "https://www.samglobaluniversity.ac.in/phd-notification/",
-    "date": "2026-12-19",
-    "category": "syllabus"
-  },
-  {
-    "university": "SAM Global University",
-    "title": "Contact",
-    "url": "https://www.samglobaluniversity.ac.in/contact/",
-    "date": "2026-12-19",
-    "category": "syllabus"
-  },
-  {
-    "university": "SAM Global University",
-    "title": "Media",
-    "url": "https://www.samglobaluniversity.ac.in/media-and-event/",
-    "date": "2026-12-19",
-    "category": "syllabus"
-  },
-  {
-    "university": "SAM Global University",
-    "title": "Print Media",
-    "url": "https://www.samglobaluniversity.ac.in/print-media/",
-    "date": "2026-12-19",
-    "category": "syllabus"
-  },
-  {
-    "university": "SAM Global University",
-    "title": "Art, Culture, Festival & Events",
-    "url": "https://www.samglobaluniversity.ac.in/event/",
-    "date": "2026-12-19",
-    "category": "syllabus"
-  },
-  {
-    "university": "SAM Global University",
-    "title": "Upcoming Event",
-    "url": "https://www.samglobaluniversity.ac.in/upcoming-events/",
-    "date": "2026-12-19",
-    "category": "syllabus"
-  },
-  {
-    "university": "SAM Global University",
-    "title": "University",
-    "url": "https://www.samglobaluniversity.ac.in/the-university/",
-    "date": "2026-12-19",
-    "category": "syllabus"
-  },
-  {
-    "university": "SAM Global University",
-    "title": "SAM Group",
-    "url": "https://www.samglobaluniversity.ac.in/sam-group/",
-    "date": "2026-12-19",
-    "category": "syllabus"
-  },
-  {
-    "university": "SAM Global University",
-    "title": "Vision Mission & Values",
-    "url": "https://www.samglobaluniversity.ac.in/vision-mission-values/",
-    "date": "2026-12-19",
-    "category": "syllabus"
-  },
-  {
-    "university": "SAM Global University",
-    "title": "Chancellor’s Message",
-    "url": "https://www.samglobaluniversity.ac.in/chancellors-message/",
-    "date": "2026-12-19",
-    "category": "syllabus"
-  },
-  {
-    "university": "SAM Global University",
-    "title": "Vice-Chancellor’s Message",
-    "url": "https://www.samglobaluniversity.ac.in/vice-chancellors-message/",
-    "date": "2026-12-19",
-    "category": "syllabus"
-  },
-  {
-    "university": "SAM Global University",
-    "title": "Awards & Achievements",
-    "url": "https://www.samglobaluniversity.ac.in/awards/",
-    "date": "2026-12-19",
-    "category": "syllabus"
-  },
-  {
-    "university": "SAM Global University",
-    "title": "University Administration",
-    "url": "https://www.samglobaluniversity.ac.in/administration/",
-    "date": "2026-12-19",
-    "category": "syllabus"
-  },
-  {
-    "university": "SAM Global University",
-    "title": "Corporate Social Responsibility",
-    "url": "https://www.samglobaluniversity.ac.in/corporate-social-responsibility/",
-    "date": "2026-12-19",
-    "category": "syllabus"
-  },
-  {
-    "university": "SAM Global University",
-    "title": "Infrastructure",
-    "url": "https://www.samglobaluniversity.ac.in/infrastructure/",
-    "date": "2026-12-19",
-    "category": "syllabus"
-  },
-  {
-    "university": "SAM Global University",
-    "title": "Approvals and Ordinances",
-    "url": "https://www.samglobaluniversity.ac.in/approvals-and-ordinances/",
-    "date": "2026-12-19",
-    "category": "syllabus"
-  },
-  {
-    "university": "SAM Global University",
-    "title": "Mandatory Disclosures",
-    "url": "https://www.samglobaluniversity.ac.in/mandatory-disclosures/",
-    "date": "2026-12-19",
-    "category": "syllabus"
-  },
-  {
-    "university": "SAM Global University",
-    "title": "Hall of Honors",
-    "url": "https://www.samglobaluniversity.ac.in/hall-of-honors/",
-    "date": "2026-12-19",
-    "category": "syllabus"
-  },
-  {
-    "university": "SAM Global University",
-    "title": "Our Tie-ups MoUs",
-    "url": "https://www.samglobaluniversity.ac.in/our-industry-tie-ups/",
-    "date": "2026-12-19",
-    "category": "syllabus"
-  },
-  {
-    "university": "SAM Global University",
-    "title": "Fee Structure",
-    "url": "https://www.samglobaluniversity.ac.in/fee-structure/",
-    "date": "2026-12-19",
-    "category": "syllabus"
-  },
-  {
-    "university": "SAM Global University",
-    "title": "Refund Policy",
-    "url": "https://www.samglobaluniversity.ac.in/refund-policy/",
-    "date": "2026-12-19",
-    "category": "syllabus"
-  },
-  {
-    "university": "SAM Global University",
-    "title": "Scholarships",
-    "url": "https://www.samglobaluniversity.ac.in/scholarships/",
-    "date": "2026-12-19",
-    "category": "syllabus"
-  },
-  {
-    "university": "SAM Global University",
-    "title": "FAQs",
-    "url": "https://www.samglobaluniversity.ac.in/faqs/",
-    "date": "2026-12-19",
-    "category": "syllabus"
-  },
-  {
-    "university": "SAM Global University",
-    "title": "General Rules and Regulations",
-    "url": "https://www.samglobaluniversity.ac.in/general-rules-and-regulations/",
-    "date": "2026-12-19",
-    "category": "syllabus"
-  },
-  {
-    "university": "SAM Global University",
-    "title": "Academic Leadership",
-    "url": "https://www.samglobaluniversity.ac.in/academic-leadership/",
-    "date": "2026-12-19",
-    "category": "syllabus"
-  },
-  {
-    "university": "SAM Global University",
-    "title": "Academic Council",
-    "url": "https://www.samglobaluniversity.ac.in/academic-council/",
-    "date": "2026-12-19",
-    "category": "syllabus"
-  },
-  {
-    "university": "SAM Global University",
-    "title": "Teaching Methodology",
-    "url": "https://www.samglobaluniversity.ac.in/teaching-methodology/",
-    "date": "2026-12-19",
-    "category": "syllabus"
-  },
-  {
-    "university": "SAM Global University",
-    "title": "Institutional Innovation Council (IIC)",
-    "url": "https://www.samglobaluniversity.ac.in/institutional-innovation-council-iic/",
-    "date": "2026-12-19",
-    "category": "syllabus"
-  },
-  {
-    "university": "SAM Global University",
-    "title": "Library",
-    "url": "https://www.samglobaluniversity.ac.in/library/",
-    "date": "2026-12-19",
-    "category": "syllabus"
-  },
-  {
-    "university": "SAM Global University",
-    "title": "Faculty of Management & Commerce",
-    "url": "https://www.samglobaluniversity.ac.in/faculty-of-management/",
-    "date": "2026-12-19",
-    "category": "syllabus"
-  },
-  {
-    "university": "SAM Global University",
-    "title": "Faculty of Arts, Social Sciences & Humanities",
-    "url": "https://www.samglobaluniversity.ac.in/faculty-of-arts-and-humanities/",
-    "date": "2026-12-19",
-    "category": "syllabus"
-  },
-  {
-    "university": "SAM Global University",
-    "title": "Faculty of Sciences",
-    "url": "https://www.samglobaluniversity.ac.in/faculty-of-science-it/",
-    "date": "2026-12-19",
-    "category": "syllabus"
-  },
-  {
-    "university": "SAM Global University",
-    "title": "Faculty of Agriculture Sciences",
-    "url": "https://www.samglobaluniversity.ac.in/faculty-of-agriculture-science/",
-    "date": "2026-12-19",
-    "category": "syllabus"
-  },
-  {
-    "university": "SAM Global University",
-    "title": "Faculty of Education",
-    "url": "https://www.samglobaluniversity.ac.in/faculty-of-education/",
-    "date": "2026-12-19",
-    "category": "syllabus"
-  },
-  {
-    "university": "SAM Global University",
-    "title": "Faculty of Engineering & Technology",
-    "url": "https://www.samglobaluniversity.ac.in/faculty-of-engg-technology/",
-    "date": "2026-12-19",
-    "category": "syllabus"
-  },
-  {
-    "university": "SAM Global University",
-    "title": "Faculty of Ayush",
-    "url": "https://www.samglobaluniversity.ac.in/faculty-of-ayush/",
-    "date": "2026-12-19",
-    "category": "syllabus"
-  },
-  {
-    "university": "SAM Global University",
-    "title": "Faculty of Medical & Paramedical Sciences",
-    "url": "https://www.samglobaluniversity.ac.in/faculty-of-medical-paramedical-science/",
-    "date": "2026-12-19",
-    "category": "syllabus"
-  },
-  {
-    "university": "SAM Global University",
-    "title": "Faculty of Nursing",
-    "url": "https://www.samglobaluniversity.ac.in/faculty-of-nursing/",
-    "date": "2026-12-19",
-    "category": "syllabus"
-  },
-  {
-    "university": "SAM Global University",
-    "title": "Faculty of Law",
-    "url": "https://www.samglobaluniversity.ac.in/faculty-of-law/",
-    "date": "2026-12-19",
-    "category": "syllabus"
-  },
-  {
-    "university": "SAM Global University",
-    "title": "Convocation Registration Form 2025",
-    "url": "https://www.samglobaluniversity.ac.in/convocation-registration-form/",
-    "date": "2026-12-19",
-    "category": "syllabus"
-  },
-  {
-    "university": "SAM Global University",
-    "title": "Sports",
-    "url": "https://www.samglobaluniversity.ac.in/sports/",
-    "date": "2026-12-19",
-    "category": "syllabus"
-  },
-  {
-    "university": "SAM Global University",
-    "title": "Art Culture & Festival",
-    "url": "https://www.samglobaluniversity.ac.in/art-and-culture/",
-    "date": "2026-12-19",
-    "category": "syllabus"
-  },
-  {
-    "university": "SAM Global University",
-    "title": "Community Service",
-    "url": "https://www.samglobaluniversity.ac.in/community-service/",
-    "date": "2026-12-19",
-    "category": "syllabus"
-  },
-  {
-    "university": "SAM Global University",
-    "title": "Student Clubs",
-    "url": "https://www.samglobaluniversity.ac.in/student-clubs/",
-    "date": "2026-12-19",
-    "category": "syllabus"
-  },
-  {
-    "university": "SAM Global University",
-    "title": "Earn While Learn",
-    "url": "https://www.samglobaluniversity.ac.in/earn-while-learn/",
-    "date": "2026-12-19",
-    "category": "syllabus"
-  },
-  {
-    "university": "SAM Global University",
-    "title": "Campus Amenities",
-    "url": "https://www.samglobaluniversity.ac.in/campus-amenities/",
-    "date": "2026-12-19",
-    "category": "syllabus"
-  },
-  {
-    "university": "SAM Global University",
-    "title": "Industrial Training Workshop",
-    "url": "https://www.samglobaluniversity.ac.in/industrial-training-workshop/",
-    "date": "2026-12-19",
-    "category": "syllabus"
-  },
-  {
-    "university": "SAM Global University",
-    "title": "Extracurricular Activities",
-    "url": "https://www.samglobaluniversity.ac.in/extracurricular-activities/",
-    "date": "2026-12-19",
-    "category": "syllabus"
-  },
-  {
-    "university": "SAM Global University",
-    "title": "Facilities For Differently Abled",
-    "url": "https://www.samglobaluniversity.ac.in/facilities-for-differently-abled/",
-    "date": "2026-12-19",
-    "category": "syllabus"
-  },
-  {
-    "university": "SAM Global University",
-    "title": "Our Recruiters",
-    "url": "https://www.samglobaluniversity.ac.in/our-recruiters/",
-    "date": "2026-12-19",
-    "category": "syllabus"
-  },
-  {
-    "university": "SAM Global University",
-    "title": "Placement Cell",
-    "url": "https://www.samglobaluniversity.ac.in/placement-cell/",
-    "date": "2026-12-19",
-    "category": "syllabus"
-  },
-  {
-    "university": "SAM Global University",
-    "title": "Corporate Interaction",
-    "url": "https://www.samglobaluniversity.ac.in/corporate-interaction/",
-    "date": "2026-12-19",
-    "category": "syllabus"
-  },
-  {
-    "university": "SAM Global University",
-    "title": "Placement Photos",
-    "url": "https://www.samglobaluniversity.ac.in/placement-photos/",
-    "date": "2026-12-19",
-    "category": "syllabus"
-  },
-  {
-    "university": "SAM Global University",
-    "title": "Our Achievement",
-    "url": "https://www.samglobaluniversity.ac.in/placements/our-achievement/",
-    "date": "2026-12-19",
-    "category": "syllabus"
-  },
-  {
-    "university": "SAM Global University",
-    "title": "Publication",
-    "url": "https://www.samglobaluniversity.ac.in/publication/",
-    "date": "2026-12-19",
-    "category": "syllabus"
-  },
-  {
-    "university": "SAM Global University",
-    "title": "Newsletters",
-    "url": "https://www.samglobaluniversity.ac.in/newsletters/",
-    "date": "2026-12-19",
-    "category": "syllabus"
-  },
-  {
-    "university": "SAM Global University",
-    "title": "Magazine",
-    "url": "https://www.samglobaluniversity.ac.in/magazine/",
-    "date": "2026-12-19",
-    "category": "syllabus"
-  },
-  {
-    "university": "SAM Global University",
-    "title": "SAM Quest",
-    "url": "https://www.samglobaluniversity.ac.in/publication/sam-quest/",
-    "date": "2026-12-19",
-    "category": "syllabus"
-  },
-  {
-    "university": "SAM Global University",
-    "title": "About SAM QUEST",
-    "url": "https://www.samglobaluniversity.ac.in/sam-quest/",
-    "date": "2026-12-19",
-    "category": "syllabus"
-  },
-  {
-    "university": "SAM Global University",
-    "title": "POLICY",
-    "url": "https://www.samglobaluniversity.ac.in/publication/policy/",
-    "date": "2026-12-19",
-    "category": "syllabus"
-  },
-  {
-    "university": "SAM Global University",
-    "title": "COPYRIGHT DECLARATION",
-    "url": "https://www.samglobaluniversity.ac.in/wp-content/uploads/2026/04/SGU-COPYRIGHT-DECLARATION-FORM-3-1.pdf",
-    "date": "2026-12-19",
-    "category": "syllabus"
-  },
-  {
-    "university": "SAM Global University",
-    "title": "EDITORIAL BOARD",
-    "url": "https://www.samglobaluniversity.ac.in/editorial-board/",
-    "date": "2026-12-19",
-    "category": "syllabus"
-  },
-  {
-    "university": "SAM Global University",
-    "title": "PROFILE LINKS",
-    "url": "https://www.samglobaluniversity.ac.in/profile-links/",
-    "date": "2026-12-19",
-    "category": "syllabus"
-  },
-  {
-    "university": "SAM Global University",
-    "title": "ADVISORY BOARD",
-    "url": "https://www.samglobaluniversity.ac.in/advisory-board/",
-    "date": "2026-12-19",
-    "category": "syllabus"
-  },
-  {
-    "university": "SAM Global University",
-    "title": "SUBMIT MANUSCRIPT",
-    "url": "https://www.samglobaluniversity.ac.in/submit-manuscript/",
-    "date": "2026-12-19",
-    "category": "syllabus"
-  },
-  {
-    "university": "SAM Global University",
-    "title": "CONTACT US",
-    "url": "https://www.samglobaluniversity.ac.in/contact-us/",
-    "date": "2026-12-19",
-    "category": "syllabus"
-  },
-  {
-    "university": "SAM Global University",
-    "title": "ARCHIVES",
-    "url": "https://www.samglobaluniversity.ac.in/archives/",
-    "date": "2026-12-19",
-    "category": "syllabus"
-  },
-  {
-    "university": "SAM Global University",
-    "title": "Archives-Vol-1-Issue-1",
-    "url": "https://www.samglobaluniversity.ac.in/archives-vol-1/",
-    "date": "2026-12-19",
-    "category": "syllabus"
-  },
-  {
-    "university": "SAM Global University",
-    "title": "Archives Vol-1 Issue 2",
-    "url": "https://www.samglobaluniversity.ac.in/archives-vol-1-issue-2/",
-    "date": "2026-12-19",
-    "category": "syllabus"
-  },
-  {
-    "university": "SAM Global University",
-    "title": "Archives Vol 2 Issue 1",
-    "url": "https://www.samglobaluniversity.ac.in/archives-vol-2-issue-1/",
-    "date": "2026-12-19",
-    "category": "syllabus"
-  },
-  {
-    "university": "SAM Global University",
-    "title": "ICET-2026",
-    "url": "https://www.samglobaluniversity.ac.in/icet-2026/",
-    "date": "2026-12-19",
-    "category": "syllabus"
-  },
-  {
-    "university": "SAM Global University",
-    "title": "Research and Development facilities",
-    "url": "https://www.samglobaluniversity.ac.in/wp-content/uploads/2025/06/Research-and-Development-facilities.pdf",
-    "date": "2026-12-19",
-    "category": "syllabus"
-  },
-  {
-    "university": "SAM Global University",
-    "title": "Research & Development",
-    "url": "https://www.samglobaluniversity.ac.in/research-development/",
-    "date": "2026-12-19",
-    "category": "syllabus"
-  },
-  {
-    "university": "SAM Global University",
-    "title": "Research Projects",
-    "url": "https://www.samglobaluniversity.ac.in/wp-content/uploads/2025/06/Research-Projects.pdf",
-    "date": "2026-12-19",
-    "category": "syllabus"
-  },
-  {
-    "university": "SAM Global University",
-    "title": "Industrial Consultancy",
-    "url": "https://www.samglobaluniversity.ac.in/wp-content/uploads/2025/06/Industrial-Consultancy.pdf",
-    "date": "2026-12-19",
-    "category": "syllabus"
-  },
-  {
-    "university": "SAM Global University",
-    "title": "Foreign Collaborations",
-    "url": "https://www.samglobaluniversity.ac.in/wp-content/uploads/2025/06/Foreign-Collaborations.pdf",
-    "date": "2026-12-19",
-    "category": "syllabus"
-  },
-  {
-    "university": "SAM Global University",
-    "title": "E Cell",
-    "url": "https://www.samglobaluniversity.ac.in/wp-content/uploads/2025/06/E-Cell.pdf",
-    "date": "2026-12-19",
-    "category": "syllabus"
-  },
-  {
-    "university": "SAM Global University",
-    "title": "IQAC",
-    "url": "https://www.samglobaluniversity.ac.in/iqac-2/",
-    "date": "2026-12-19",
-    "category": "syllabus"
-  },
-  {
-    "university": "SAM Global University",
-    "title": "Academic Collaborations and MoUs",
-    "url": "https://www.samglobaluniversity.ac.in/academic-collaborations-and-mous/",
-    "date": "2026-12-19",
-    "category": "syllabus"
-  },
-  {
-    "university": "SAM Global University",
-    "title": "University Brochure",
-    "url": "https://www.samglobaluniversity.ac.in/university_brochure/",
-    "date": "2026-12-19",
-    "category": "syllabus"
-  },
-  {
-    "university": "SAM Global University",
-    "title": "SGRC",
-    "url": "https://www.samglobaluniversity.ac.in/sgrc-2/",
-    "date": "2026-12-19",
-    "category": "syllabus"
-  },
-  {
-    "university": "SAM Global University",
-    "title": "INTERNAL COMPLAINTS COMMITTEE (ICC)",
-    "url": "https://www.samglobaluniversity.ac.in/internal-complaints-committee-icc-2/",
-    "date": "2026-12-19",
-    "category": "syllabus"
-  },
-  {
-    "university": "SAM Global University",
-    "title": "Equal Oppertunity Cell",
-    "url": "https://www.samglobaluniversity.ac.in/equal-oppertunity-cell-2/",
-    "date": "2026-12-19",
-    "category": "syllabus"
-  },
-  {
-    "university": "SAM Global University",
-    "title": "Socio-Economically Disadvantaged Groups Cell",
-    "url": "https://www.samglobaluniversity.ac.in/sedg-2/",
-    "date": "2026-12-19",
-    "category": "syllabus"
-  },
-  {
-    "university": "SAM Global University",
-    "title": "Alumni",
-    "url": "https://www.samglobaluniversity.ac.in/wp-content/uploads/2025/06/1-alumni.pdf",
-    "date": "2026-12-19",
-    "category": "syllabus"
-  },
-  {
-    "university": "SAM Global University",
-    "title": "Annunal Report",
-    "url": "https://www.samglobaluniversity.ac.in/annunal-report/",
-    "date": "2026-12-19",
-    "category": "syllabus"
-  },
-  {
-    "university": "SAM Global University",
-    "title": "Annual Report SGU 2023-24",
-    "url": "https://www.samglobaluniversity.ac.in/annual-report-sgu-2023-24/",
-    "date": "2026-12-19",
-    "category": "syllabus"
-  },
-  {
-    "university": "SAM Global University",
-    "title": "Annual Report SGU 2022-23",
-    "url": "https://www.samglobaluniversity.ac.in/annual-report-sgu-2022-23/",
-    "date": "2026-12-19",
-    "category": "syllabus"
-  },
-  {
-    "university": "SAM Global University",
-    "title": "Annual Report SGU 2021-22",
-    "url": "https://www.samglobaluniversity.ac.in/annual-report-sgu-2021-22/",
-    "date": "2026-12-19",
-    "category": "syllabus"
-  },
-  {
-    "university": "SAM Global University",
-    "title": "HR Policy",
-    "url": "https://www.samglobaluniversity.ac.in/hr-policy/",
-    "date": "2026-12-19",
-    "category": "syllabus"
-  },
-  {
-    "university": "SAM Global University",
-    "title": "Research Policy",
-    "url": "https://www.samglobaluniversity.ac.in/research-policy-3/",
-    "date": "2026-12-19",
-    "category": "syllabus"
-  },
-  {
-    "university": "SAM Global University",
-    "title": "Audit Logs",
-    "url": "https://www.samglobaluniversity.ac.in/audit-logs/",
+    "title": "CBSE Class 12 Syllabus 2026–27: Subject-Wise PDF Download for Science, Commerce & Arts – Complete Guide",
+    "url": "https://www.samglobaluniversity.ac.in/cbse-class-12-syllabus-2026-27-subject-wise-pdf-download-for-science-commerce-arts-complete-guide/",
     "date": "2026-12-19",
     "category": "syllabus"
   },
@@ -1284,13 +1326,6 @@
     "university": "SAM Global University",
     "title": "After 12th Careers (179)",
     "url": "https://www.samglobaluniversity.ac.in/category/after-12th-careers/",
-    "date": "2026-12-19",
-    "category": "syllabus"
-  },
-  {
-    "university": "SAM Global University",
-    "title": "SAM Global University",
-    "url": "https://www.samglobaluniversity.ac.in/author/silveryinfotech/",
     "date": "2026-12-19",
     "category": "syllabus"
   },
@@ -1452,20 +1487,6 @@
     "university": "SAM Global University",
     "title": "Best Pharmacy Colleges in Bhopal – Courses, Fees, Admissions 2026",
     "url": "https://www.samglobaluniversity.ac.in/best-private-pharmacy-colleges-in-bhopal-courses-fees-admissions-2026/",
-    "date": "2026-12-19",
-    "category": "syllabus"
-  },
-  {
-    "university": "SAM Global University",
-    "title": "How to Attempt 90 MCQs in 60 Minutes: Time Management Tips for GENIUS 2027",
-    "url": "https://www.samglobaluniversity.ac.in/how-to-attempt-90-mcqs-in-60-minutes-time-management-tips-for-genius-2027/",
-    "date": "2026-12-19",
-    "category": "syllabus"
-  },
-  {
-    "university": "SAM Global University",
-    "title": "CBSE Class 12 Syllabus 2026–27: Subject-Wise PDF Download for Science, Commerce & Arts – Complete Guide",
-    "url": "https://www.samglobaluniversity.ac.in/cbse-class-12-syllabus-2026-27-subject-wise-pdf-download-for-science-commerce-arts-complete-guide/",
     "date": "2026-12-19",
     "category": "syllabus"
   },
