@@ -45,7 +45,7 @@ export function HomePage() {
         <div className="home-page__container">
           <div className="home-page__layout">
             <div className="home-page__primary">
-               <div className="home-page__sponsor-wrap">
+               {/*<div className="home-page__sponsor-wrap">
                 <a
                   href="https://www.bubhopal.ac.in/1594/Online-Result"
                   target="_blank"
@@ -58,7 +58,7 @@ export function HomePage() {
                     loading="lazy"
                   />
                 </a>
-              </div>
+              </div>*/}
               {/*<div className="home-page__sponsor-wrap home-page__stickers">
                 <a
                   href="https://result.rgpv.ac.in/Result/ProgramSelect.aspx"
