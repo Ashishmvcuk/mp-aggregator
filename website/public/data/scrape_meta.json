@@ -1,19 +1,19 @@
 {
-  "scrapedAt": "2026-12-19T15:43:09+00:00",
-  "websiteSyncAt": "2026-12-19T15:43:09Z",
-  "runStartedAt": "2026-12-19T15:33:34+00:00",
-  "runId": "scrapper_new_20261219T153334Z",
+  "scrapedAt": "2026-12-23T15:00:55+00:00",
+  "websiteSyncAt": "2026-12-23T15:00:55Z",
+  "runStartedAt": "2026-12-23T14:53:15+00:00",
+  "runId": "scrapper_new_20261223T145315Z",
   "scraperVersion": "scrapper_new-0.1.0",
   "siteReleaseVersion": "1.1.0",
   "source": "scrapper_new",
   "categoryCounts": {
-    "admit_cards": 266,
+    "admit_cards": 323,
     "blogs": 0,
-    "enrollments": 145,
-    "jobs": 21,
-    "news": 942,
-    "results": 221,
-    "syllabus": 223
+    "enrollments": 167,
+    "jobs": 24,
+    "news": 1256,
+    "results": 217,
+    "syllabus": 103
   },
-  "ciRunId": "50504624189"
+  "ciRunId": "51361344187"
 }
